@@ -48,7 +48,7 @@ Building reliable software solutions for businesses, startups, and individuals.
 </div>
 
 
-<h2 align="center">## 🐟 Meet Kikko
+<h2 align="center">Meet Kikko 🐟 
 My little digital companion, growing with every commit.</h2>
 
 <p align="center">
