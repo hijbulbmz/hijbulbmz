@@ -1,3 +1,10 @@
+<h2 align="center">## 🐟 Meet Kikko
+My little digital companion, growing with every commit.</h2>
+
+<p align="center">
+  <img src="./koi/koi.gif" width="100%" alt="GitHub Koi"/>
+</p>
+
 <div align="center">
 
 # Hi there, I'm Hijbul 👋
