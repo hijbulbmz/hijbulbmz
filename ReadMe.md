@@ -1,10 +1,3 @@
-<h2 align="center">## 🐟 Meet Kikko
-My little digital companion, growing with every commit.</h2>
-
-<p align="center">
-  <img src="./koi/koi.gif" width="100%" alt="GitHub Koi"/>
-</p>
-
 <div align="center">
 
 # Hi there, I'm Hijbul 👋
@@ -54,4 +47,10 @@ Building reliable software solutions for businesses, startups, and individuals.
   <img src="https://streak-stats.demolab.com/?user=hijbulbmz&theme=dark&hide_border=false" alt="GitHub Streak" />
 </div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+<h2 align="center">## 🐟 Meet Kikko
+My little digital companion, growing with every commit.</h2>
+
+<p align="center">
+  <img src="./koi/koi.gif" width="100%" alt="GitHub Koi"/>
+</p>
